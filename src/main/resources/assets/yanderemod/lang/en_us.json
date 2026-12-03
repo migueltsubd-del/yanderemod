@@ -1,0 +1,16 @@
+{
+  "item.yanderemod.yandere_diary": "Yandere Diary",
+  "entity.yanderemod.yandere": "Yandere Companion",
+  "yandere.screen.title": "Choose your companion",
+  "yandere.screen.subtitle": "She will never leave you...",
+  "yandere.message.summoned": "%s has arrived. She is yours now... and you are hers.",
+  "yandere.message.changed": "%s is now by your side.",
+  "yandere.line.0": "%s... please don't look at anyone else.",
+  "yandere.line.1": "Only I understand you, %s. Only me.",
+  "yandere.line.2": "If anyone hurts you, I'll make sure they never do it again.",
+  "yandere.line.3": "I saw you talking to someone... I didn't like that at all.",
+  "yandere.line.4": "You're mine, %s. Forever.",
+  "yandere.line.5": "I'll never let you go. Never.",
+  "yandere.line.6": "I'll protect you even if I have to get rid of everyone.",
+  "yandere.line.7": "Smile for me, %s. Only for me."
+}
